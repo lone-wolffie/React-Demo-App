@@ -80,7 +80,7 @@
 .login-form button:hover { background-color: #1d4ed8; }
 
 .success-message {
-    color: lime;
+    color: rgb(13, 117, 13);
     margin-top: 8px;
     font-size: 0.95rem;
     font-weight: 600;
