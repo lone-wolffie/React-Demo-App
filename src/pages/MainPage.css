@@ -1,0 +1,15 @@
+.main-page {
+    min-height: 100vh;
+    padding: 40px;
+    background-color: #f8fafc;
+    text-align: center;
+}
+
+.main-page h1 {
+    color: #1e293b;
+    margin-bottom: 15px;
+}
+
+.main-page p {
+    color: #64748b;
+}

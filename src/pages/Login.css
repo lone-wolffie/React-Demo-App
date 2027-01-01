@@ -84,6 +84,7 @@
     margin-top: 8px;
     font-size: 0.95rem;
     font-weight: 600;
+    text-align: center;
 }
 
 .error-message {
@@ -91,6 +92,7 @@
     margin-top: 8px;
     font-size: 0.9rem;
     font-weight: 600;
+    text-align: center;
 }
 
 /* Responsive design */
