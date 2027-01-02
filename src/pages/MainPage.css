@@ -38,6 +38,22 @@
     overflow-wrap: anywhere;
 }
 
+.search-input {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px;
+    margin-bottom: 25px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+}
+
+.search-input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
 .error-message {
     color: #dc2626;
     padding: 20px;
